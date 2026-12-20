@@ -1,0 +1,23 @@
+#window {
+    background-color: #111310;
+    color: #ffffff;
+    border: 2px solid #68C05C;
+}
+#input, #input:focus, #input:active, #input:hover {
+    background-color: #0A0F0B;
+    margin: 0 0 10px 0;
+    color: #ffffff;
+    border: 1px solid #18391A;
+    border-image: none;
+    outline: none;
+    box-shadow: none;
+    background-image: none;
+}
+#entry:selected {
+    background-color: #18391A;
+    border: 2px solid #68C05C;
+}
+#outer-box {
+    padding: 15px;
+}
+
