@@ -1,0 +1,20 @@
+format = '[$directory$git_status$git_branch> ](green)'
+add_newline = false
+[git_status]
+format = "[($all_status$ahead_behind )]($style)"
+up_to_date="[Up to date](green)"
+ahead = '[⇡${count}](cyan)'
+behind = '[⇣${count}](red)'
+conflicted = "[MERGE CONFLICTS](bold red) "
+untracked = "[Untracked](bold yellow) "
+stashed = "[Stashed](magenta) "
+modified = "[Mod](magenta) "
+staged = "[Staged](bold green) "
+deleted = "[Del](magenta) "
+[directory]
+style = 'green'
+format = '[$path]($style)[$read_only]($read_only_style) '
+use_logical_path = false
+truncation_length = 0
+truncate_to_repo = false
+
