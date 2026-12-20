@@ -21,7 +21,7 @@ include /home/user/.config/sway/binds
 # This is commented in Debian, because the Sway wallpaper files are in a separate
 # package `sway-backgrounds`. Installing this package drops a config file to
 # /etc/sway/config.d/
- output * bg /home/user/Datadrive/c-dup/Chaimeow.jpeg fill
+ output * bg /home/user/daily/Chaimeow.jpeg fill
 #
 # Example configuration:
 #
